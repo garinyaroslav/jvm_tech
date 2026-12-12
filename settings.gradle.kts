@@ -4,5 +4,4 @@ plugins {
 
 rootProject.name = "jvm-tech"
 
-include("annotations")
-
+include("proxy", "annotations")
