@@ -6,7 +6,7 @@
 
 1. `Main` запускает Jetty 12.1, регистрирует сервлеты и фильтр, добавляет три демонстрационные записи.
 2. `ClientServiceImpl` проверяет имя и email и обращается к `ClientDao`. В `InMemoryClientDao` записи хранятся в `ConcurrentHashMap`, идентификаторы назначает `AtomicLong`. Данные существуют до остановки сервера.
-3. `ClientPageServlet` выводит список через Thymeleaf. `ClientApiServlet` обрабатывает CRUD и использует Jackson для JSON. `HelloServlet` демонстрирует чтение параметра `name`.
+3. `ClientPageServlet` выводит список через Thymeleaf. `ClientApiServlet` обрабатывает CRUD и использует Jackson для JSON.
 4. `LoggingFilter` сохраняет время начала в запросе, увеличивает счётчики в `HttpSession` и `ServletContext`, записывает метод, путь, поток и время завершения.
 5. `GET /api/clients/analyze` имитирует анализ с задержкой в 1200 мс. Параллельные запросы обслуживаются потоками Jetty.
 
