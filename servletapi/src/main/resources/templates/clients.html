@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Справочник клиентов</title>
+</head>
+<body>
+<main>
+    <h1>Справочник клиентов</h1>
+    <p>Записей в справочнике: <strong th:text="${#lists.size(clients)}">0</strong></p>
+    <div>
+        <p th:if="${#lists.isEmpty(clients)}">В справочнике пока нет клиентов.</p>
+        <table th:unless="${#lists.isEmpty(clients)}">
+            <thead>
+            <tr><th scope="col">ID</th><th scope="col">Имя</th><th scope="col">Email</th></tr>
+            </thead>
+            <tbody>
+            <tr th:each="client : ${clients}">
+                <td th:text="${client.id()}">1</td>
+                <td th:text="${client.name()}">Имя клиента</td>
+                <td th:text="${client.email()}">client@example.org</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+    <p><a href="/api/clients">Открыть список в JSON</a></p>
+</main>
+</body>
+</html>

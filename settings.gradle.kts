@@ -4,4 +4,4 @@ plugins {
 
 rootProject.name = "jvm-tech"
 
-include("concurrency", "multithreading", "proxy", "annotations")
+include("servletapi", "concurrency", "multithreading", "proxy", "annotations")
