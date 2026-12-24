@@ -1,0 +1,26 @@
+[0.003s][info][gc] Using G1
+[0.022s][info][gc] GC(0) Pause Young (Concurrent Start) (G1 Humongous Allocation) 1M->1M(8M) 0.863ms
+[0.022s][info][gc] GC(1) Concurrent Undo Cycle
+[0.022s][info][gc] GC(1) Concurrent Undo Cycle 0.075ms
+[0.034s][info][gc] GC(2) Pause Young (Normal) (G1 Evacuation Pause) (Evacuation Failure: Allocation) 5M->6M(8M) 2.341ms
+[0.039s][info][gc] GC(3) Pause Full (G1 Compaction Pause) 6M->5M(8M) 5.318ms
+[0.042s][info][gc] GC(4) Pause Young (Concurrent Start) (G1 Evacuation Pause) 6M->6M(8M) 1.109ms
+[0.042s][info][gc] GC(5) Concurrent Mark Cycle
+[0.048s][info][gc] GC(6) Pause Young (Normal) (G1 Evacuation Pause) (Evacuation Failure: Allocation) 7M->7M(8M) 2.033ms
+[0.058s][info][gc] GC(7) Pause Full (G1 Compaction Pause) 7M->7M(8M) 9.576ms
+[0.067s][info][gc] GC(8) Pause Full (G1 Compaction Pause) 7M->6M(8M) 8.880ms
+[0.067s][info][gc] GC(5) Concurrent Mark Cycle 24.881ms
+[0.070s][info][gc] GC(9) Pause Young (Normal) (G1 Evacuation Pause) (Evacuation Failure: Allocation) 7M->7M(8M) 1.401ms
+[0.076s][info][gc] GC(10) Pause Full (G1 Compaction Pause) 7M->7M(8M) 6.671ms
+[0.099s][info][gc] GC(11) Pause Full (G1 Compaction Pause) 7M->7M(8M) 22.791ms
+[0.100s][info][gc] GC(12) Pause Young (Concurrent Start) (G1 Evacuation Pause) 7M->7M(8M) 0.448ms
+[0.100s][info][gc] GC(14) Concurrent Mark Cycle
+[0.107s][info][gc] GC(13) Pause Full (G1 Compaction Pause) 7M->7M(8M) 6.963ms
+[0.117s][info][gc] GC(15) Pause Full (G1 Compaction Pause) 7M->7M(8M) 9.909ms
+[0.117s][info][gc] GC(14) Concurrent Mark Cycle 16.993ms
+[0.117s][info][gc] GC(16) Pause Young (Normal) (G1 Evacuation Pause) 7M->7M(8M) 0.256ms
+[0.120s][info][gc] GC(17) Pause Full (G1 Compaction Pause) 7M->1M(8M) 2.167ms
+Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at SensorApp.base(SensorApp.java:35)
+	at SensorApp.run(SensorApp.java:88)
+	at SensorApp.main(SensorApp.java:104)

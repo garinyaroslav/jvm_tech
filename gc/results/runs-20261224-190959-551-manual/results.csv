@@ -1,0 +1,4 @@
+mode;gc;mb;rep;status;ms;young;full;pauses;sum_ms;max_ms;phase
+base;G1;256;1;OK;1475.071;35;0;59;401.460;30.945;
+base;G1;2048;1;OK;2151.287;5;0;7;527.392;170.801;
+base;G1;256;2;OK;1392.601;35;0;59;381.931;22.503;
